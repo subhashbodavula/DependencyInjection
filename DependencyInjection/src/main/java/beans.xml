@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+        "http://www.springframework.org/dtd/spring-beans-2.0.dtd">
+
+<beans>
+	<bean class="com.di.Employee" id = "obj1">
+		<property name="id" value = "111"/>
+		<property name="name" value = "subhash"/>
+		<property name="salary" value = "75000.00"/>
+		<property name="roles">
+			<list>
+				<value>Mentoring Students</value>
+				<value>Preparing QPs</value>
+				<value>Posting Marks</value>
+			</list>
+		</property>
+		
+		<property name="team">
+			<map>
+				<entry key = "222" value = "Kohli"></entry>
+				<entry key = "333" value = "Jaya Kohli"></entry>
+				<entry key = "444" value = "Supriya Kohli"></entry>
+			</map>
+		</property>
+		
+		<property name="address" ref = "obj2"></property>
+	</bean>
+
+	<bean class = "com.di.Address" id = "obj2">
+		<property name="hno" value = "8-49"/>
+		<property name="street" value = "lollipop street"/>
+		<property name="city" value = "Banglore"/>
+		<property name="state" value = "RCB state"/>
+	</bean>
+
+</beans>
